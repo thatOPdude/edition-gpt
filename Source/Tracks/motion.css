@@ -1,0 +1,47 @@
+.egfx{font-size:12px;color:var(--ink);padding:0 2px 12px;min-width:0}
+.egfx .egfxGroup{background:transparent;margin:0;border:0;border-bottom:1px solid var(--line);padding:0;border-radius:0}
+.egfx .egfxGroup summary{display:flex;align-items:center;gap:8px;cursor:pointer;height:37px;font:600 12px "Segoe UI";letter-spacing:.1px}
+.egfx .egfxGroup summary:before{content:"";border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);width:5px;height:5px;margin:0 3px}
+.egfx .egfxGroup[open]>summary:before{transform:rotate(45deg) translateY(-2px)}
+.egfx .egfxGroup summary:hover{color:var(--accent)}
+.egfx .egfxControls{display:grid;gap:7px;padding:1px 0 13px;grid-template-columns:minmax(0,1fr)}
+.egfx .egfxLine,.egfx .egfxSlider,.egfx .egfxKeys,.egfx .egfxCurves{display:flex;align-items:center;gap:7px;min-width:0;color:#bec4ce}
+.egfx .egfxLine>span,.egfx .egfxSlider>span{flex:0 0 72px;font-size:11.5px}
+.egfx .egfxSlider>span{cursor:ew-resize}
+.egfx .egfxLine>*:not(span),.egfx .egfxCurves>*{flex:1;min-width:0}
+.egfx .egfxControls button.egfxBtn,.egfx>button.egfxBtn,.egfx .egfxLine select.egfxSelect,.egfx .egfxLine input.egfxColor,.egfx .egfxSlider input.egfxNumber{font:500 12px "Segoe UI";height:27px;min-height:0;border:1px solid #383c44;padding:0 7px;background:#24272d;color:var(--ink);border-radius:5px;cursor:pointer;margin:0;box-shadow:none;min-width:0}
+.egfx .egfxControls button.egfxBtn:hover:not(:disabled),.egfx>button.egfxBtn:hover{background:#32363f}
+.egfx>button.egfxBtn{margin-top:12px;width:100%;background:transparent;color:var(--soft)}
+.egfx .egfxControls button.egfxBtn[aria-pressed=true]{background:#1b3b37;border-color:#426761;color:var(--accent)}
+.egfx .egfxControls button.egfxBtn:disabled{opacity:.45;cursor:default}
+.egfx .egfxLine select.egfxSelect{width:100%;padding-right:4px}
+.egfx .egfxLine input.egfxColor{padding:1px 3px}
+.egfx .egfxSlider input.egfxNumber{font:12px var(--mono);text-align:right;color:#e3e8ef;background:#111317;border-color:#2d3036;width:56px;flex:0 0 56px;padding:3px 5px;appearance:textfield;user-select:text;cursor:text;height:24px}
+.egfx .egfxNumber::-webkit-inner-spin-button,.egfx .egfxNumber::-webkit-outer-spin-button{appearance:none}
+.egfx .egfxSlider input.egfxRange{flex:1;min-width:10px;width:100%;appearance:none;height:20px;padding:0;margin:0;border:none;border-radius:0;cursor:pointer;background:linear-gradient(to right,#79edd1 0 var(--pct),#434955 var(--pct) 100%) center/100% 3px no-repeat}
+.egfx .egfxSlider input.egfxRange::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border-radius:50%;background:#e2e9ed;box-shadow:0 1px 4px #0006}
+.egfx .egfxSlider input.egfxRange:hover::-webkit-slider-thumb{background:var(--accent)}
+.egfx .egfxKeys{margin:0 0 4px;gap:4px}
+.egfx .egfxKeys button.egfxBtn{font-size:18px;width:26px;padding:0}
+.egfx .egfxKeys button.egfxBtn:nth-child(2){font-size:12px;width:95px}
+.egfx .egfxCount{font:11px var(--mono);margin-left:auto;color:var(--soft)}
+.egfx p.egfxNote{font:11.5px/1.5 "Segoe UI";color:var(--soft);margin:5px 0}
+.egfx .egfxFile{display:none!important}
+.egfx .egfxWheels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.egfx .egfxWheelWrap{display:grid;gap:7px;justify-items:center;margin:4px 0}
+.egfx .egfxWheel{position:relative;width:88%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#888 2%,transparent 73%),conic-gradient(#fc5f5f,#e9e055,#43d885,#55dfed,#686bff,#e353d0,#fc5f5f);cursor:crosshair;touch-action:none}
+.egfx .egfxDot{width:10px;height:10px;border:2px solid white;box-shadow:0 0 2px #000,inset 0 0 2px #000;position:absolute;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.egfx .egfxWheelWrap button.egfxBtn{font-size:11px;border:0;background:none;height:18px;padding:0;color:var(--soft)}
+.egfx .egfxChart{width:100%;aspect-ratio:512/280;height:auto;background:linear-gradient(to bottom,#292c32 1px,transparent 1px) 0 0/100% 25%,linear-gradient(to right,#292c32 1px,transparent 1px) 0 0/25% 100%,#111317;border:1px solid #373b43;cursor:crosshair;touch-action:none;border-radius:4px}
+
+
+.egfx .egfxTrackActions{display:flex;gap:6px}
+.egfx .egfxTrackActions button.egfxBtn{flex:1}
+.egfx .egfxTracker{position:relative;cursor:crosshair;justify-self:center;max-width:100%;overflow:hidden;border-radius:5px}
+.egfx .egfxTracker img{display:block;max-width:100%;max-height:170px;pointer-events:none}
+.egfx .egfxMark{position:absolute;transform:translate(-50%,-50%);height:9.44%;width:5.31%;border:1px solid var(--accent);box-shadow:0 0 0 1px black,inset 0 0 0 1px black;pointer-events:none}
+
+.egfx .egfxPath{display:block;width:auto;max-width:100%;height:auto;max-height:300px;justify-self:center;background:repeating-conic-gradient(#181b20 0 25%,#282c32 0 50%) 0 0/18px 18px;cursor:crosshair;touch-action:none;border-radius:5px}
+#tool .egfx .egfxTrackActions button.egfxBtn,#tool .egfx .egfxWheelWrap button.egfxBtn{padding-inline:3px}
+
+.egfx .egfxStrip{display:block;width:100%;height:20px;background:#101317;cursor:crosshair;border-radius:4px}

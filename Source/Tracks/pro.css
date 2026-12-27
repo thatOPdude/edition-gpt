@@ -1,0 +1,26 @@
+main{grid-template-columns:367px minmax(0,1fr) clamp(216px,19vw,340px)}#dock{display:flex;min-height:0;border-radius:9px;overflow:hidden;background:#181a1e}#rail{width:54px;overflow:auto;background:#131519;padding:5px 3px;scrollbar-width:none}#rail button{width:100%;font-size:10px;color:#9da7b7;background:transparent;padding:0;height:49px;margin:1px 0}#rail button:hover,#rail button.current{background:#223934;color:var(--accent)}#rail svg{display:block;margin:0 auto 4px;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#inspector{flex:1;min-width:0;overflow:auto;scrollbar-gutter:stable}#toolName{padding:0 13px;position:sticky;top:0;z-index:9;background:#181a1ef7;border-bottom:1px solid #2c3037;height:39px}#tool{font-size:12px;color:#bec6d1;padding:10px 12px 24px;overflow-wrap:anywhere}#tool :is(input,textarea,select,button){max-width:100%;font-size:12px}#tool button{padding-inline:9px}#tool :is(input:not([type=checkbox],[type=range],[type=color]),textarea){background:#101216;color:white;border:1px solid #353b45;border-radius:5px;padding:6px}#tool h3{font-size:12px;color:#e7ebf0;margin:14px 0 6px}.kit{display:grid;grid-template-columns:1fr 1fr;gap:5px}.kit button{height:30px}.markRow{display:flex;gap:4px;margin-top:6px}.markRow input{min-width:0;flex:1}.markRow button{font:11px var(--mono)}#compCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:90000;pointer-events:none}#monitor,#wide{font-size:11px;height:26px;padding:0 6px}#projectSettings{min-width:40px}#viewer:fullscreen{background:#0d0e11}#viewer h2{white-space:nowrap}#delivery{width:430px}#exportFields{display:grid;gap:10px;grid-template-columns:1fr 1fr}#exportFields label{display:grid;gap:5px;color:#b6c2cc;font-size:12px}#exportFields select,#bitrate{width:100%;min-width:0}#outPath{user-select:text;overflow-wrap:anywhere;color:var(--accent)}#renderNow{background:var(--accent);color:#102322}#renderProgress{width:100%;display:block;accent-color:var(--accent);margin:15px 0}.clip.linked{box-shadow:inset 0 0 0 2px #efbd6f}.markerDot{position:absolute;top:26px;transform:rotate(45deg);background:#ffbf69;width:8px;height:8px;pointer-events:none}body.focus main{grid-template-columns:367px minmax(0,1fr)}body.focus aside{display:none}body.clean main{grid-template-columns:54px minmax(0,1fr)}body.clean #inspector{display:none}#viewer{overflow:hidden}#library{min-height:58px}
+@media(max-width:1050px){main{grid-template-columns:332px minmax(0,1fr) 185px}aside,#viewer{padding-inline:7px}#tool{padding-inline:8px}#viewer h2{gap:5px}#timeline nav{gap:4px}#timeline nav button{padding-inline:6px}}
+#rail{display:flex;flex-direction:column;container-type:size;overflow:hidden}#rail button{height:auto;flex:1;min-height:0;max-height:51px}#rail svg{height:clamp(14px,4.4cqh,20px);margin-bottom:2px}
+@container (height < 372px){#rail button{font-size:0}#rail svg{height:17px;margin:0 auto}}
+.clip.graphic{background:#483958}.clip.graphic.selected{outline-color:#dcc6fc}.clip.graphic span{color:#fff0ff}
+#toolName{box-shadow:0 4px 8px #14161b44}#dock{border:1px solid #21252b}#rail button.current{box-shadow:inset 2px 0 0 var(--accent)}#rail{border-right:1px solid #282c32}
+#delivery progress{height:5px}#delivery label{min-width:0}
+#timeline nav{overflow-x:auto;scrollbar-width:thin}
+#delivery{max-height:90vh;overflow:auto}#delivery #outSummary{font-size:12px;color:#b8c2ce}#delivery h2{margin-bottom:10px}#delivery #exportFields label:last-of-type{grid-column:1/-1}#exportFields select:disabled{opacity:.55}.kit+.kit{margin-top:6px}
+#pin .markerDot{pointer-events:auto;cursor:ew-resize;z-index:4;outline:1px solid #201c17}
+#pin .markerDot:hover{background:#ffdfaf;box-shadow:0 0 0 3px #f0a34d4a}
+
+
+
+/* Only one picture is ever on screen. Decoders continue supplying audio and frames. */
+#screen:has(> #compCanvas:not([hidden])) > video{visibility:hidden;pointer-events:none}
+#screen > #compCanvas{display:block;opacity:1;background:black;isolation:isolate}
+#screen > #compCanvas[hidden]{display:none!important}
+
+
+
+main>aside{border:1px solid #21252b;scrollbar-gutter:stable}
+#dock{min-width:0}
+@media(max-width:1050px){body.focus:not(.clean) main{grid-template-columns:332px minmax(0,1fr)}}
+@media(max-width:930px){main{grid-template-columns:314px minmax(0,1fr) 175px}#rail{width:48px;flex-shrink:0}#rail button{font-size:9px}#projectSettings{padding-inline:5px}#transport{gap:4px}#viewer #time{font-size:10px}#viewer #mute{padding-inline:6px}#destinations{gap:3px}#destinations select{padding-inline:3px;font-size:11px}}
+@media(max-width:930px){@container (height < 410px){#rail button{font-size:0}}}

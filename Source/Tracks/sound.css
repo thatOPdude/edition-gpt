@@ -1,0 +1,20 @@
+.sd-root{display:flex;flex-direction:column;gap:9px;color:var(--ink);font:12px/1.45 "Segoe UI",sans-serif;min-width:0;padding:0 1px 14px}
+.sd-root .sd-box{display:flex;flex-direction:column;gap:7px;border:1px solid #33363e;background:#1b1e24;border-radius:9px;padding:11px;min-width:0}
+.sd-root .sd-heading{font-size:13px;font-weight:650;letter-spacing:.1px;margin-bottom:2px}
+.sd-root .sd-row{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:21px;min-width:0;margin:0;color:#ced3dc;font-size:12px}
+.sd-root .sd-row output{font:12px var(--mono);color:var(--accent)}
+.sd-root .sd-note{font-size:11.5px;color:#a6aeba;line-height:1.5;margin:0;white-space:normal}
+.sd-root .sd-length,.sd-root .sd-status{background:#182f2e;color:var(--accent);padding:7px 9px;border-radius:5px;overflow-wrap:anywhere;font-size:12px}
+.sd-root .sd-status{position:sticky;top:0;z-index:2}
+.sd-root .sd-length{text-align:center;white-space:pre;font-family:var(--mono)}
+.sd-root .sd-busy:before{content:"";display:inline-block;width:8px;height:8px;border:2px solid #477974;border-top-color:var(--accent);border-radius:50%;margin-right:7px;animation:sd-turn .9s linear infinite}
+@keyframes sd-turn{to{transform:rotate(360deg)}}
+.sd-root textarea,.sd-root select{background:#121419;color:var(--ink);border:1px solid #363c46;border-radius:5px;font:12px/1.5 "Segoe UI",sans-serif;padding:4px 7px;min-width:0}
+.sd-root textarea{width:100%;resize:vertical;min-height:65px;user-select:text}
+.sd-root select{width:60%;height:30px}
+.sd-root input[type=checkbox]{accent-color:var(--accent);height:15px;width:15px;margin:0;cursor:pointer}
+.sd-root input.sd-range{display:block;width:100%;margin:-3px 0 3px;height:14px;accent-color:var(--accent);cursor:pointer}
+.sd-root button{width:100%;height:31px;padding:0 6px;font-size:12px;border-radius:5px;background:#30353e}
+.sd-root button.sd-primary:enabled{background:var(--accent);color:#102422}
+.sd-root button.sd-primary:enabled:hover{background:#9cf4dd}
+.sd-root button:disabled{cursor:wait;opacity:.65}
